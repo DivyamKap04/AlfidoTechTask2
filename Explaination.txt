@@ -1,0 +1,8 @@
+Explanation of API Script
+
+The script uses the requests library to fetch data from a weather API.
+The API returns data in JSON format, which is parsed using response.json().
+The user enters a city name, and the program retrieves real-time weather data.
+Filtering logic is applied to give weather-based advice (hot/cold/comfortable).
+Exception handling is implemented using try-except to handle errors like:invalid city, network issues,API errors
+	
